@@ -12,5 +12,5 @@ My name is Pavel, and I am a C#/Python developer.
 - [Instructions Parser v2](https://github.com/Papasha01/Instructions-Parser) – A program for transferring data from ContentControls blocks in a Word file to an Excel table  
 
 📫 **You can also find me here:**  
-- Telegram – [@Levykinx](https://t.me/Levykinx)  
+- Telegram – [@papasha01](https://t.me/papasha01)  
 - VK – [https://vk.com/pavelevykin](https://vk.com/pavelevykin)
