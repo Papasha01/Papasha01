@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://dont-miss.fun"><img src="https://img.shields.io/badge/DONT--MISS.FUN-0D1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Don't Miss" height="34"></a>
   <a href="https://t.me/papasha01"><img src="https://img.shields.io/badge/TELEGRAM-0D1117?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" height="34"></a>
-  <a href="mailto:levykinx@ya.ru"><img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="34"></a>
+  <a href="mailto:pavelevikin@ya.ru"><img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="34"></a>
   <a href="https://spb.hh.ru/resume/cac57949ff10aba7950039ed1f6d5444597630"><img src="https://img.shields.io/badge/RESUME-0D1117?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" height="34"></a>
 </p>
 
@@ -34,12 +34,6 @@ My technical playground revolves around **C#/.NET 9, ASP.NET Core, Entity Framew
 - **[Screener 2.0](https://github.com/Papasha01/Screener-2.0)** — crypto screener with signals and Telegram alerts
 - **[YHealthy](https://github.com/Papasha01/YHealthy)** — doctor appointment management system
 - **[KingsCloth](https://github.com/Papasha01/KingsCloth)** — inventory and retail automation system
-
-## 📫 Say hi
-
-- Telegram — [@papasha01](https://t.me/papasha01)
-- Email — [levykinx@ya.ru](mailto:levykinx@ya.ru)
-- Habr Career — [career.habr.com/pavelevykin](https://career.habr.com/pavelevykin)
 
 Always open to interesting backend .NET work — remote or in Saint Petersburg.
 
