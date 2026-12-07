@@ -17,11 +17,22 @@
 
 ---
 
-I build enterprise systems and the unglamorous parts that make them work — business logic in **C#/.NET**, **ASP.NET Core** APIs, BPMSoft customization, database design on **PostgreSQL** and **MS SQL Server**, and integrations that don't fall over at 3 a.m.
+<table>
+<tr>
+<td width="65%" valign="top">
 
-Right now most of my energy goes into **[Don't Miss](https://dont-miss.fun)** — a personal product I design, build and run solo. Event discovery: Next.js front end, FastAPI services and background workers, Postgres, MinIO, Docker Compose, Nginx, Grafana and Loki for observability, deployed on my own VPS.
+I build enterprise systems and the unglamorous parts that make them work — business logic in <strong>C#/.NET</strong>, <strong>ASP.NET Core</strong> APIs, BPMSoft customization, database design on <strong>PostgreSQL</strong> and <strong>MS SQL Server</strong>, and integrations that don't fall over at 3 a.m.
 
-My technical playground revolves around **C#/.NET 9, ASP.NET Core, Entity Framework Core, RabbitMQ / Kafka, Docker and Kubernetes** — plus Python whenever the job calls for parsers, FastAPI services or LLM pipelines. I like the kind of automation that quietly deletes manual work: collectors, deduplication, geocoding, AI categorisation, scheduled jobs nobody has to think about anymore.
+Right now most of my energy goes into <strong><a href="https://dont-miss.fun">Don't Miss</a></strong> — a personal product I design, build and run solo. Event discovery: Next.js front end, FastAPI services and background workers, Postgres, MinIO, Docker Compose, Nginx, Grafana and Loki for observability, deployed on my own VPS.
+
+My technical playground revolves around <strong>C#/.NET 9, ASP.NET Core, Entity Framework Core, RabbitMQ / Kafka, Docker and Kubernetes</strong> — plus Python whenever the job calls for parsers, FastAPI services or LLM pipelines. I like the kind of automation that quietly deletes manual work: collectors, deduplication, geocoding, AI categorisation, scheduled jobs nobody has to think about anymore.
+
+</td>
+<td width="35%" align="center" valign="top">
+  <img src="assets/saturn.png" width="260" alt="Saturn">
+</td>
+</tr>
+</table>
 
 ## 🔥 Currently working on
 
