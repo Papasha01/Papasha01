@@ -1,12 +1,27 @@
-# Hey there! 👋
+<p align="center">
+  <img src="assets/banner.jpg" alt="Pavel Levykin — .NET Developer" width="100%">
+</p>
 
-I'm Pavel — **.NET Developer** and a product-minded backend engineer based in Saint Petersburg, Russia.
+<p align="center">
+  <a href="https://dont-miss.fun"><img src="https://img.shields.io/badge/DONT--MISS.FUN-0D1117?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Don't Miss" height="34"></a>
+  <a href="https://t.me/papasha01"><img src="https://img.shields.io/badge/TELEGRAM-0D1117?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" height="34"></a>
+  <a href="mailto:levykinx@ya.ru"><img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="34"></a>
+  <a href="https://spb.hh.ru/resume/cac57949ff10aba7950039ed1f6d5444597630"><img src="https://img.shields.io/badge/RESUME-0D1117?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" height="34"></a>
+</p>
 
-I build enterprise systems and the unglamorous parts that make them work: business logic in C#/.NET, REST APIs on ASP.NET Core, BPMSoft customization, database design on PostgreSQL and MS SQL Server, and integrations that don't fall over at 3 a.m.
+<h3 align="center">Hey there! I'm Pavel 👋</h3>
 
-Right now most of my energy goes into **Don't Miss** — a personal product I design, build and run solo. Event discovery: Next.js front end, FastAPI services and background workers, Postgres, MinIO, Docker Compose, Nginx, Grafana and Loki for observability, deployed on my own VPS.
+<p align="center">
+  <b>.NET Developer</b> · backend &amp; integrations · Saint Petersburg, Russia
+</p>
 
-My technical playground revolves around **C#/.NET 9, ASP.NET Core, Entity Framework Core, BPMSoft, PostgreSQL, RabbitMQ / Kafka, Docker and Kubernetes** — plus Python whenever the job calls for parsers, FastAPI services or LLM pipelines. I like the kind of automation that quietly deletes manual work: collectors, deduplication, geocoding, AI categorisation, scheduled jobs nobody has to think about anymore.
+---
+
+I build enterprise systems and the unglamorous parts that make them work — business logic in **C#/.NET**, **ASP.NET Core** APIs, BPMSoft customization, database design on **PostgreSQL** and **MS SQL Server**, and integrations that don't fall over at 3 a.m.
+
+Right now most of my energy goes into **[Don't Miss](https://dont-miss.fun)** — a personal product I design, build and run solo. Event discovery: Next.js front end, FastAPI services and background workers, Postgres, MinIO, Docker Compose, Nginx, Grafana and Loki for observability, deployed on my own VPS.
+
+My technical playground revolves around **C#/.NET 9, ASP.NET Core, Entity Framework Core, RabbitMQ / Kafka, Docker and Kubernetes** — plus Python whenever the job calls for parsers, FastAPI services or LLM pipelines. I like the kind of automation that quietly deletes manual work: collectors, deduplication, geocoding, AI categorisation, scheduled jobs nobody has to think about anymore.
 
 ## 🔥 Currently working on
 
@@ -23,7 +38,11 @@ My technical playground revolves around **C#/.NET 9, ASP.NET Core, Entity Framew
 ## 📫 Say hi
 
 - Telegram — [@papasha01](https://t.me/papasha01)
-- VK — [vk.com/pavelevykin](https://vk.com/pavelevykin)
-- Don't Miss — [dont-miss.fun](https://dont-miss.fun)
+- Email — [levykinx@ya.ru](mailto:levykinx@ya.ru)
+- Habr Career — [career.habr.com/pavelevykin](https://career.habr.com/pavelevykin)
 
 Always open to interesting backend .NET work — remote or in Saint Petersburg.
+
+<p align="center">
+  <img src="assets/footer.jpg" alt="" width="100%">
+</p>
