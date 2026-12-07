@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="Pavel Levykin — .NET Developer" width="100%">
+<img width="100%" height="360" alt="custom-banner" src="https://github.com/user-attachments/assets/5726818b-d839-4cec-806c-6a18148f2785" />
+
+  
 </p>
 
 <p align="center">
@@ -29,7 +31,7 @@ My technical playground revolves around <strong>C#/.NET 9, ASP.NET Core, Entity 
 
 </td>
 <td width="35%" align="center" valign="top">
-  <img src="assets/saturn.png" width="260" alt="Saturn">
+  <img src="https://raw.githubusercontent.com/Papasha01/Papasha01/main/assets/saturn-transparent.png" width="260" alt="Saturn">
 </td>
 </tr>
 </table>
