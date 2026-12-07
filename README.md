@@ -37,6 +37,5 @@ My technical playground revolves around **C#/.NET 9, ASP.NET Core, Entity Framew
 
 Always open to interesting backend .NET work — remote or in Saint Petersburg.
 
-<p align="center">
-  <img src="assets/footer.jpg" alt="" width="100%">
-</p>
+<img width="1178" height="19" alt="image" src="https://github.com/user-attachments/assets/63342546-6a5e-4b15-81bf-8dd20cb3d07e" />
+
