@@ -44,9 +44,8 @@ My technical playground revolves around <strong>C#/.NET 9, ASP.NET Core, Entity 
 ## 🧐 Things I've built
 
 - **[Instructions Parser](https://github.com/Papasha01/Instructions-Parser)** — export data from Word content controls straight into Excel
-- **[Screener 2.0](https://github.com/Papasha01/Screener-2.0)** — crypto screener with signals and Telegram alerts
-- **[YHealthy](https://github.com/Papasha01/YHealthy)** — doctor appointment management system
 - **[KingsCloth](https://github.com/Papasha01/KingsCloth)** — inventory and retail automation system
+- **[ProSpaceTest](https://github.com/Papasha01/ProSpaceTest)** — ASP.NET Core API for a retail order system, layered and with EF Core migrations
 
 Always open to interesting backend .NET work — remote or in Saint Petersburg.
 
